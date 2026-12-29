@@ -12,7 +12,7 @@ import scala.util.Success
 //#main-class
 object QuickstartApp {
   // #start-http-server
-  private def startHttpServer(routes: Route)(implicit system: ActorSystem[?]): Unit = {
+  private def startHttpServer(routes: Route)(implicit system: ActorSystem[_]): Unit = {
     // Pekko HTTP still needs a classic ActorSystem to start
     import system.executionContext
 

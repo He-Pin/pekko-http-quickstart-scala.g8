@@ -11,7 +11,7 @@ import spray.json.DefaultJsonProtocol
 
 object JsonFormats {
   // import the default encoders for primitive types (Int, String, Lists etc)
-  import DefaultJsonProtocol.*
+  import DefaultJsonProtocol._
 
   implicit val userJsonFormat: RootJsonFormat[User] = jsonFormat3(User.apply)
   implicit val usersJsonFormat: RootJsonFormat[Users] = jsonFormat1(Users.apply)
